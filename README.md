@@ -69,9 +69,5 @@ My expertise lies in combining **clean UI design** with **robust functionality**
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shawon787-cyber&show_icons=true&theme=tokyonight" />
-</p>
-
-<p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=shawon787-cyber&theme=tokyonight" />
 </p>
